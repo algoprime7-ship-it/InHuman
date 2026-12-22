@@ -1,0 +1,38 @@
+# Copy this file to .env and paste in the SAME values you have in Vercel.
+# (Vercel → your project → Settings → Environment Variables. Copy every one you use.)
+
+PORT=3000
+
+# The voice server runs on this same droplet, so point to it locally:
+VOICE_SERVER_URL=http://127.0.0.1:8000
+VOICE_SERVER_KEY=your-voice-server-key
+
+# AI
+GEMINI_API_KEY=
+GEMINI_MODEL=
+
+# Database (copy WHICHEVER Redis/KV variables you already use on Vercel, names and all)
+# e.g. KV_REST_API_URL=... and KV_REST_API_TOKEN=...  (or UPSTASH_REDIS_REST_URL / _TOKEN)
+
+# Sign-in
+GOOGLE_CLIENT_ID=
+
+# Email
+SMTP_USER=
+SMTP_PASS=
+SMTP_HOST=
+SMTP_PORT=587
+
+# Push notifications
+VAPID_PUBLIC=
+VAPID_PRIVATE=
+VAPID_EMAIL=admin@inhumanai.online
+
+# PayPal auto-approve
+PAYPAL_CLIENT_ID=
+PAYPAL_SECRET=
+PAYPAL_WEBHOOK_ID=
+PAYPAL_ENV=live
+
+# MT5 bridge (if used)
+MT5_BRIDGE_URL=
